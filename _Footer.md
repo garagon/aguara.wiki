@@ -1,0 +1,1 @@
+[GitHub](https://github.com/garagon/aguara) | [Releases](https://github.com/garagon/aguara/releases) | [Aguara Watch](https://watch.aguarascan.com/) | [Go Docs](https://pkg.go.dev/github.com/garagon/aguara)
